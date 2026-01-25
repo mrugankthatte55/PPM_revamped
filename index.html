@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacific Pile & Marine | Engineering the Future of the Americas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --brand-blue: #1e40af; --deep-steel: #0f172a; }
+        body { background-color: #ffffff; color: #0f172a; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .heading-heavy { font-family: 'Archivo', sans-serif; font-weight: 900; text-transform: uppercase; letter-spacing: -0.03em; line-height: 0.85; }
+        
+        /* Navigation visibility shroud */
+        .main-nav { background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%); transition: all 0.3s ease; }
+        .nav-link { color: white; text-shadow: 0 2px 4px rgba(0,0,0,0.3); font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+
+        /* Hero Split Layout */
+        .hero-split { min-height: 100vh; display: flex; align-items: center; position: relative; background: #f8fafc; }
+        .hero-image-container { 
+            clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%);
+            background-image: linear-gradient(rgba(15, 23, 42, 0.1), rgba(15, 23, 42, 0.1)), url('img4.png');
+            background-size: cover; background-position: center;
+        }
+
+        .metrics-card { background: white; border-left: 4px solid var(--brand-blue); box-shadow: 20px 20px 60px rgba(0,0,0,0.08); }
+        .outline-text { color: transparent; -webkit-text-stroke: 1px var(--deep-steel); }
+        
+        /* Project Hover Effect */
+        .project-card img { transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+        .project-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed top-0 w-full z-[100] main-nav px-8 py-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <div class="flex items-center gap-6">
+            <a href="/" class="flex items-center gap-4 group">
+    <div class="h-12 w-auto transition-transform group-hover:scale-105">
+        <img src="PPM-Logo-1.png" alt="PPM Logo" class="h-full w-auto object-contain">
+    </div>
+</a>
+        </div>
+        
+        <div class="hidden lg:flex gap-10 items-center">
+            <div class="group relative py-4">
+                <a href="#" class="nav-link flex items-center gap-2">Services <i class="fa-solid fa-chevron-down text-[8px]"></i></a>
+                <div class="absolute top-full left-0 w-80 bg-slate-900/95 backdrop-blur-md border-t-2 border-blue-600 p-6 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 shadow-2xl">
+                    <ul class="flex flex-col gap-4 text-[10px] font-bold text-white/70 uppercase tracking-widest">
+                        <li class="hover:text-blue-400 transition"><a href="#">Port Facilities & Terminals</a></li>
+                        <li class="hover:text-blue-400 transition"><a href="#">Dredging & Capping Services</a></li>
+                        <li class="hover:text-blue-400 transition"><a href="#">Hydropower</a></li>
+                        <li class="hover:text-blue-400 transition"><a href="#">Industrial & Transportation</a></li>
+                        <li class="hover:text-blue-400 transition"><a href="#">Oil & Gas</a></li>
+                        <li class="hover:text-blue-400 transition"><a href="#">Marine Casualty & Response</a></li>
+                    </ul>
+                </div>
+            </div>
+            <a href="#about" class="nav-link">About Us</a>
+            <a href="#projects" class="nav-link">Project Map</a>
+            <button class="bg-blue-600 text-white px-8 py-3 font-bold text-[10px] uppercase tracking-widest hover:bg-blue-500 transition shadow-lg">Contact Engineering</button>
+        </div>
+    </div>
+</nav>
+
+    <section class="hero-split">
+        <div class="container mx-auto px-8 grid lg:grid-cols-2 gap-12 relative z-10">
+            <div class="pt-12">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="h-[2px] w-8 bg-blue-600"></span>
+                    <span class="text-blue-600 font-black uppercase tracking-[0.3em] text-[10px]">Heavy Civil Contractor</span>
+                </div>
+                <h1 class="heading-heavy text-7xl md:text-[8.5rem] text-slate-900 mb-8">
+                    STRENGTH <br> <span class="outline-text">BEYOND.</span>
+                </h1>
+                <p class="text-slate-500 max-w-sm text-lg mb-10 leading-relaxed font-medium">
+                    Pacific Pile & Marine delivers complex engineering solutions for the infrastructure of the Americas.
+                </p>
+
+                <div class="metrics-card p-10 grid grid-cols-3 gap-8 max-w-xl">
+                    <div>
+                        <p class="heading-heavy text-4xl text-blue-800">400+</p>
+                        <p class="text-[9px] font-bold uppercase tracking-widest text-slate-400 mt-1">Project Sites</p>
+                    </div>
+                    <div class="border-x border-slate-100 px-6">
+                        <p class="heading-heavy text-4xl text-blue-800">150+</p>
+                        <p class="text-[9px] font-bold uppercase tracking-widest text-slate-400 mt-1">Prime Clients</p>
+                    </div>
+                    <div>
+                        <p class="heading-heavy text-4xl text-blue-800">15+</p>
+                        <p class="text-[9px] font-bold uppercase tracking-widest text-slate-400 mt-1">Years of Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute right-0 top-0 w-1/2 h-full hidden lg:block hero-image-container">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-transparent h-40"></div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white px-8">
+    <div class="max-w-7xl mx-auto">
+        
+        <div class="grid lg:grid-cols-12 gap-12 mb-20">
+            <div class="lg:col-span-4">
+                <span class="text-blue-600 font-bold uppercase tracking-[0.4em] text-[10px] mb-4 block">Our Identity</span>
+                <h2 class="heading-heavy text-5xl text-slate-900">ENGINEERING <br>EXCELLENCE.</h2>
+            </div>
+            <div class="lg:col-span-8 border-l border-slate-100 pl-12">
+                <p class="text-slate-600 text-xl leading-relaxed mb-6">
+                    Pacific Pile & Marine (PPM) is a premier marine and pile driving contractor. With a reputation built on precision, reliability, and safety, we specialize in complex marine construction projects.
+                </p>
+                <p class="text-slate-500 text-md leading-relaxed">
+                    Our team is made up of highly skilled professionals committed to excellence. From engineers to field crews, every member plays a vital role in ensuring projects are completed on time and on budget.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-0 border border-slate-200">
+            <div class="p-12 border-b md:border-b-0 md:border-r border-slate-200 hover:bg-slate-50 transition">
+                <h4 class="font-black text-xs uppercase tracking-widest text-blue-800 mb-4">Precision</h4>
+                <p class="text-slate-600 text-sm leading-relaxed">Finding ways to improve past obstacles and thrive in an ever-changing environment.</p>
+            </div>
+            <div class="p-12 border-b md:border-b-0 md:border-r border-slate-200 hover:bg-slate-50 transition">
+                <h4 class="font-black text-xs uppercase tracking-widest text-blue-800 mb-4">Reliability</h4>
+                <p class="text-slate-600 text-sm leading-relaxed">Operating as one team toward collective goals with open, fearless communication.</p>
+            </div>
+            <div class="p-12 hover:bg-slate-50 transition">
+                <h4 class="font-black text-xs uppercase tracking-widest text-blue-800 mb-4">Safety</h4>
+                <p class="text-slate-600 text-sm leading-relaxed">Unrelenting commitment to the health, wellness, and safety of our employees and partners.</p>
+            </div>
+        </div>
+
+        <div class="mt-20 bg-slate-900 p-12 relative overflow-hidden">
+            <div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="max-w-2xl">
+                    <span class="text-blue-500 font-bold uppercase tracking-widest text-[9px] mb-2 block">The Vision</span>
+                    <h3 class="text-white text-2xl font-light leading-snug">
+                        "To build the future of the Americas in a way that all stakeholders want and value, while providing great quality lives to our employees."
+                    </h3>
+                </div>
+                <button class="whitespace-nowrap bg-blue-600 text-white px-8 py-4 font-bold text-[10px] uppercase tracking-widest hover:bg-blue-500 transition">
+                    Learn Our History
+                </button>
+            </div>
+            <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 30px 30px;"></div>
+        </div>
+
+    </div>
+</section>
+
+    <section id="projects" class="py-32 bg-slate-950 px-8 overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
+            <div class="relative">
+                <span class="text-blue-500 font-bold uppercase tracking-[0.4em] text-[10px] mb-4 block">Proven Infrastructure</span>
+                <h2 class="heading-heavy text-6xl md:text-7xl text-white">Project <br> Spotlight</h2>
+                <div class="absolute -left-8 top-0 h-full w-1 bg-blue-600/30"></div>
+            </div>
+            <p class="text-slate-500 max-w-sm text-sm leading-relaxed border-l border-white/10 pl-6 mb-2">
+                Specializing in complex marine construction projects that require both technical expertise and innovative solutions.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px] md:auto-rows-[350px]">
+            
+            <div class="md:col-span-8 md:row-span-2 project-card group cursor-pointer overflow-hidden relative rounded-sm">
+                <img src="img5.png" class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-90"></div>
+                
+                <div class="absolute top-10 right-10 flex flex-col items-end">
+                    <span class="bg-blue-600 text-white text-[9px] font-black px-3 py-1 uppercase tracking-widest">Featured</span>
+                </div>
+
+                <div class="absolute bottom-12 left-12 max-w-md">
+                    <p class="text-blue-400 font-bold text-[10px] uppercase tracking-[0.3em] mb-4">Port Facilities & Terminals</p>
+                    <h3 class="heading-heavy text-4xl md:text-5xl text-white mb-6">Deep Water <br> Terminal Expansion</h3>
+                    <div class="flex items-center gap-4 text-white/50 text-[10px] font-bold uppercase tracking-widest group-hover:text-white transition">
+                        <span>View Project Case</span>
+                        <i class="fa-solid fa-arrow-right-long group-hover:translate-x-2 transition"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-4 md:row-span-1 project-card group cursor-pointer overflow-hidden relative rounded-sm">
+                <img src="img7.png" class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                <div class="absolute inset-0 bg-blue-900/40 mix-blend-multiply opacity-0 group-hover:opacity-100 transition"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+                
+                <div class="absolute bottom-8 left-8">
+                    <p class="text-blue-400 font-bold text-[9px] uppercase tracking-widest mb-1">Bridge Foundations</p>
+                    <h3 class="heading-heavy text-xl text-white">Interstate Span Piling</h3>
+                </div>
+            </div>
+
+            <div class="md:col-span-4 md:row-span-1 project-card group cursor-pointer overflow-hidden relative rounded-sm border border-white/5">
+                <img src="img6.png" class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+                
+                <div class="absolute bottom-8 left-8">
+                    <p class="text-blue-400 font-bold text-[9px] uppercase tracking-widest mb-1">Dredging & Capping</p>
+                    <h3 class="heading-heavy text-xl text-white">Environmental Remediation</h3>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="mt-16 flex justify-center">
+            <button class="px-12 py-4 border border-white/20 text-white text-[10px] font-bold uppercase tracking-[0.4em] hover:bg-white hover:text-slate-900 transition duration-500">
+                Full Industrial Portfolio
+            </button>
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-white py-24 px-8 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+            <div class="text-center md:text-left">
+                <div class="heading-heavy text-4xl italic text-blue-900 mb-2">PPM</div>
+                <p class="text-slate-400 text-[10px] font-bold tracking-widest uppercase">Pacific Pile & Marine, L.P.</p>
+            </div>
+            <div class="flex gap-12 text-[10px] font-bold tracking-[0.3em] uppercase text-slate-600">
+                <a href="#" class="hover:text-blue-700 transition">Careers</a>
+                <a href="#" class="hover:text-blue-700 transition">Safety</a>
+                <a href="#" class="hover:text-blue-700 transition">Contact</a>
+            </div>
+            <div class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">
+                © 2026 Engineering the Americas.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
